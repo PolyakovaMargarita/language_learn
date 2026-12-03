@@ -1,43 +1,117 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Bip Learn Words</title>
-  <meta name="description" content="Политика конфиденциальности и поддержка приложения «Bip Learn Words»." />
+  <meta name="description" content="Bip Learn Words is a multilingual vocabulary-learning app with short exercises, games, and the Bip companion." />
   <link rel="stylesheet" href="styles.css" />
+  <script defer src="language.js"></script>
 </head>
-<body>
+<body data-title-en="Bip Learn Words" data-title-ru="Bip Learn Words" data-title-es="Bip Learn Words" data-title-uk="Bip Learn Words">
   <div class="wrap">
     <nav class="nav">
       <a class="brand" href="index.html"><span class="logo">B</span> Bip Learn Words</a>
-      <div class="links">
-        <a class="active" href="index.html">Главная</a>
-        <a href="privacy.html">Конфиденциальность</a>
-        <a href="support.html">Поддержка</a>
+      <div class="nav-actions">
+        <div class="links">
+          <a class="active" href="index.html"><span data-lang="en">Home</span><span data-lang="ru" hidden>Главная</span><span data-lang="es" hidden>Inicio</span><span data-lang="uk" hidden>Головна</span></a>
+          <a href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="ru" hidden>Конфиденциальность</span><span data-lang="es" hidden>Privacidad</span><span data-lang="uk" hidden>Конфіденційність</span></a>
+          <a href="support.html"><span data-lang="en">Support</span><span data-lang="ru" hidden>Поддержка</span><span data-lang="es" hidden>Soporte</span><span data-lang="uk" hidden>Підтримка</span></a>
+        </div>
+        <div class="language-switch" aria-label="Page language">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+          <button type="button" data-set-lang="uk" aria-pressed="false">UK</button>
+        </div>
       </div>
     </nav>
 
-    <header class="hero">
-      <div class="eyebrow">Английский · испанский · через игру</div>
-      <h1>Bip Learn Words</h1>
-      <p>Учи английский и испанский словарь с играми и помощником Бипом. Прогресс на устройстве. Бесплатно, без покупок и без обязательного аккаунта. Есть реклама Google AdMob: баннер в заданиях и реклама за награду по желанию.</p>
-    </header>
+    <main data-lang="en">
+      <header class="hero">
+        <div class="eyebrow">Languages · exercises · games</div>
+        <h1>Bip Learn Words</h1>
+        <p>Learn vocabulary in several languages through short exercises and games with your companion Bip. Your learning progress stays on your device. The app is free, requires no account, and is supported by Google AdMob advertising.</p>
+      </header>
 
-    <div class="grid two">
-      <a class="card" href="privacy.html" style="text-decoration:none;color:inherit">
-        <span class="badge">PRIVACY</span>
-        <h2>Политика конфиденциальности</h2>
-        <p>Как приложение обрабатывает данные: прогресс хранится локально, без собственной аналитики; реклама показывается через Google AdMob.</p>
-      </a>
-      <a class="card" href="support.html" style="text-decoration:none;color:inherit">
-        <span class="badge" style="background:#eaf4ff;color:#3c83e8">SUPPORT</span>
-        <h2>Поддержка</h2>
-        <p>Контакт для связи по вопросам приложения.</p>
-      </a>
-    </div>
+      <div class="grid two">
+        <a class="card" href="privacy.html" style="text-decoration:none;color:inherit">
+          <span class="badge">PRIVACY</span>
+          <h2>Privacy Policy</h2>
+          <p>Learn how the app handles data: learning progress is stored locally, we do not run our own analytics, and advertising is served by Google AdMob.</p>
+        </a>
+        <a class="card" href="support.html" style="text-decoration:none;color:inherit">
+          <span class="badge" style="background:#eaf4ff;color:#3c83e8">SUPPORT</span>
+          <h2>Support</h2>
+          <p>Contact us if you need help with the app or want to report a problem.</p>
+        </a>
+      </div>
+    </main>
 
-    <p class="footer">© Bip Learn Words · com.snowingsnake.languageLearn</p>
+    <main data-lang="ru" hidden>
+      <header class="hero">
+        <div class="eyebrow">Языки · задания · игры</div>
+        <h1>Bip Learn Words</h1>
+        <p>Изучайте слова на нескольких языках с помощью коротких заданий, игр и помощника Бипа. Прогресс обучения хранится на вашем устройстве. Приложение бесплатное, не требует аккаунта и поддерживается рекламой Google AdMob.</p>
+      </header>
+
+      <div class="grid two">
+        <a class="card" href="privacy.html" style="text-decoration:none;color:inherit">
+          <span class="badge">КОНФИДЕНЦИАЛЬНОСТЬ</span>
+          <h2>Политика конфиденциальности</h2>
+          <p>Узнайте, как приложение обрабатывает данные: прогресс хранится локально, мы не ведём собственную аналитику, а реклама показывается через Google AdMob.</p>
+        </a>
+        <a class="card" href="support.html" style="text-decoration:none;color:inherit">
+          <span class="badge" style="background:#eaf4ff;color:#3c83e8">ПОДДЕРЖКА</span>
+          <h2>Поддержка</h2>
+          <p>Свяжитесь с нами, если вам нужна помощь с приложением или вы хотите сообщить о проблеме.</p>
+        </a>
+      </div>
+    </main>
+
+    <main data-lang="es" hidden>
+      <header class="hero">
+        <div class="eyebrow">Idiomas · ejercicios · juegos</div>
+        <h1>Bip Learn Words</h1>
+        <p>Aprende vocabulario en varios idiomas con ejercicios breves, juegos y tu compañero Bip. El progreso se guarda en tu dispositivo. La aplicación es gratuita, no requiere una cuenta y se financia con publicidad de Google AdMob.</p>
+      </header>
+
+      <div class="grid two">
+        <a class="card" href="privacy.html" style="text-decoration:none;color:inherit">
+          <span class="badge">PRIVACIDAD</span>
+          <h2>Política de privacidad</h2>
+          <p>Consulta cómo trata los datos la aplicación: el progreso se guarda localmente, no utilizamos un sistema propio de analítica y la publicidad se muestra mediante Google AdMob.</p>
+        </a>
+        <a class="card" href="support.html" style="text-decoration:none;color:inherit">
+          <span class="badge" style="background:#eaf4ff;color:#3c83e8">SOPORTE</span>
+          <h2>Soporte</h2>
+          <p>Contacta con nosotros si necesitas ayuda con la aplicación o quieres informar de un problema.</p>
+        </a>
+      </div>
+    </main>
+
+    <main data-lang="uk" hidden>
+      <header class="hero">
+        <div class="eyebrow">Мови · завдання · ігри</div>
+        <h1>Bip Learn Words</h1>
+        <p>Вивчайте слова кількома мовами за допомогою коротких завдань, ігор і помічника Біпа. Прогрес навчання зберігається на вашому пристрої. Застосунок безкоштовний, не потребує облікового запису й підтримується рекламою Google AdMob.</p>
+      </header>
+
+      <div class="grid two">
+        <a class="card" href="privacy.html" style="text-decoration:none;color:inherit">
+          <span class="badge">КОНФІДЕНЦІЙНІСТЬ</span>
+          <h2>Політика конфіденційності</h2>
+          <p>Дізнайтеся, як застосунок обробляє дані: прогрес зберігається локально, ми не використовуємо власну аналітику, а реклама показується через Google AdMob.</p>
+        </a>
+        <a class="card" href="support.html" style="text-decoration:none;color:inherit">
+          <span class="badge" style="background:#eaf4ff;color:#3c83e8">ПІДТРИМКА</span>
+          <h2>Підтримка</h2>
+          <p>Зв’яжіться з нами, якщо вам потрібна допомога із застосунком або ви хочете повідомити про проблему.</p>
+        </a>
+      </div>
+    </main>
+
+    <p class="footer">Bip Learn Words · com.snowingsnake.languageLearn</p>
   </div>
 </body>
 </html>
