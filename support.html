@@ -1,42 +1,149 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Поддержка — Бип</title>
-  <meta name="description" content="Поддержка приложения Бип: контакт для связи." />
+  <title>Support — Bip Learn Words</title>
+  <meta name="description" content="Support and contact information for Bip Learn Words." />
   <link rel="stylesheet" href="styles.css" />
+  <script defer src="language.js"></script>
 </head>
-<body>
+<body data-title-en="Support — Bip Learn Words" data-title-ru="Поддержка — Bip Learn Words" data-title-es="Soporte — Bip Learn Words" data-title-uk="Підтримка — Bip Learn Words">
   <div class="wrap">
     <nav class="nav">
-      <a class="brand" href="index.html"><span class="logo">Б</span> Бип</a>
-      <div class="links">
-        <a href="index.html">Главная</a>
-        <a href="privacy.html">Конфиденциальность</a>
-        <a class="active" href="support.html">Поддержка</a>
+      <a class="brand" href="index.html"><span class="logo">B</span> Bip Learn Words</a>
+      <div class="nav-actions">
+        <div class="links">
+          <a href="index.html"><span data-lang="en">Home</span><span data-lang="ru" hidden>Главная</span><span data-lang="es" hidden>Inicio</span><span data-lang="uk" hidden>Головна</span></a>
+          <a href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="ru" hidden>Конфиденциальность</span><span data-lang="es" hidden>Privacidad</span><span data-lang="uk" hidden>Конфіденційність</span></a>
+          <a class="active" href="support.html"><span data-lang="en">Support</span><span data-lang="ru" hidden>Поддержка</span><span data-lang="es" hidden>Soporte</span><span data-lang="uk" hidden>Підтримка</span></a>
+        </div>
+        <div class="language-switch" aria-label="Page language">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+          <button type="button" data-set-lang="uk" aria-pressed="false">UK</button>
+        </div>
       </div>
     </nav>
 
-    <header class="hero">
-      <div class="eyebrow">Support</div>
-      <h1>Поддержка</h1>
-      <p>Напишите нам, если нужна помощь с приложением Бип.</p>
-    </header>
+    <main data-lang="en">
+      <header class="hero">
+        <div class="eyebrow">Support</div>
+        <h1>How can we help?</h1>
+        <p>Contact us if you need help with Bip Learn Words or want to report a problem.</p>
+      </header>
 
-    <article class="card">
-      <h2>Связаться</h2>
-      <p>Email: <a href="mailto:margaritka251289@gmail.com">margaritka251289@gmail.com</a></p>
-      <p>Ответим в течение нескольких рабочих дней.</p>
-      <a class="cta" href="mailto:margaritka251289@gmail.com">Написать письмо</a>
-    </article>
+      <article class="card">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:margaritka251289@gmail.com">margaritka251289@gmail.com</a></p>
+        <p>We usually reply within a few business days.</p>
+        <a class="cta" href="mailto:margaritka251289@gmail.com">Send an email</a>
+      </article>
 
-    <article class="card en">
-      <h2>Support (EN)</h2>
-      <p>Email: <a href="mailto:margaritka251289@gmail.com">margaritka251289@gmail.com</a>. We usually reply within a few business days.</p>
-    </article>
+      <article class="card">
+        <h2>Frequently asked questions</h2>
+        <h3>My progress disappeared after reinstalling</h3>
+        <p>Progress is stored only on the device. Uninstalling the app removes the local database. Cloud sync is not currently available.</p>
+        <h3>I do not receive reminders</h3>
+        <p>Enable reminders in Bip Learn Words settings and allow notifications in your iOS or Android system settings.</p>
+        <h3>There is no sound or pronunciation</h3>
+        <p>Check the music and sound settings in the app, the device volume, and silent mode. Pronunciation uses recorded audio or the device speech engine.</p>
+        <h3>Languages</h3>
+        <p>The interface is available in English, Spanish, Russian, and Ukrainian. Available study-language combinations depend on the selected native language.</p>
+        <h3>Advertising and purchases</h3>
+        <p>The app is free, contains Google AdMob advertising, and currently has no in-app purchases.</p>
+      </article>
+    </main>
 
-    <p class="footer">Бип · com.snowingsnake.languageLearn</p>
+    <main data-lang="ru" hidden>
+      <header class="hero">
+        <div class="eyebrow">Поддержка</div>
+        <h1>Чем мы можем помочь?</h1>
+        <p>Свяжитесь с нами, если вам нужна помощь с Bip Learn Words или вы хотите сообщить о проблеме.</p>
+      </header>
+
+      <article class="card">
+        <h2>Связаться</h2>
+        <p>Email: <a href="mailto:margaritka251289@gmail.com">margaritka251289@gmail.com</a></p>
+        <p>Обычно мы отвечаем в течение нескольких рабочих дней.</p>
+        <a class="cta" href="mailto:margaritka251289@gmail.com">Написать письмо</a>
+      </article>
+
+      <article class="card">
+        <h2>Частые вопросы</h2>
+        <h3>Прогресс пропал после переустановки</h3>
+        <p>Прогресс хранится только на устройстве. При удалении приложения локальная база стирается. Облачной синхронизации пока нет.</p>
+        <h3>Не приходят напоминания</h3>
+        <p>Включите напоминания в настройках Bip Learn Words и разрешите уведомления в системных настройках iOS или Android.</p>
+        <h3>Нет звука или произношения</h3>
+        <p>Проверьте настройки музыки и звуков в приложении, громкость и беззвучный режим устройства. Для произношения используются записи или системный движок речи.</p>
+        <h3>Языки</h3>
+        <p>Интерфейс доступен на английском, испанском, русском и украинском языках. Доступные пары изучения зависят от выбранного родного языка.</p>
+        <h3>Реклама и покупки</h3>
+        <p>Приложение бесплатное, содержит рекламу Google AdMob и пока не предлагает встроенных покупок.</p>
+      </article>
+    </main>
+
+    <main data-lang="es" hidden>
+      <header class="hero">
+        <div class="eyebrow">Soporte</div>
+        <h1>¿Cómo podemos ayudarte?</h1>
+        <p>Contacta con nosotros si necesitas ayuda con Bip Learn Words o quieres informar de un problema.</p>
+      </header>
+
+      <article class="card">
+        <h2>Contacto</h2>
+        <p>Correo electrónico: <a href="mailto:margaritka251289@gmail.com">margaritka251289@gmail.com</a></p>
+        <p>Normalmente respondemos en unos días laborables.</p>
+        <a class="cta" href="mailto:margaritka251289@gmail.com">Enviar un correo</a>
+      </article>
+
+      <article class="card">
+        <h2>Preguntas frecuentes</h2>
+        <h3>Mi progreso desapareció después de reinstalar la aplicación</h3>
+        <p>El progreso se guarda únicamente en el dispositivo. Al desinstalar la aplicación se elimina la base de datos local. Actualmente no hay sincronización en la nube.</p>
+        <h3>No recibo recordatorios</h3>
+        <p>Activa los recordatorios en los ajustes de Bip Learn Words y permite las notificaciones en los ajustes del sistema iOS o Android.</p>
+        <h3>No hay sonido o pronunciación</h3>
+        <p>Comprueba los ajustes de música y sonido de la aplicación, el volumen del dispositivo y el modo silencio. La pronunciación utiliza grabaciones o el sistema de voz del dispositivo.</p>
+        <h3>Idiomas</h3>
+        <p>La interfaz está disponible en inglés, español, ruso y ucraniano. Las combinaciones de idiomas de estudio disponibles dependen del idioma nativo seleccionado.</p>
+        <h3>Publicidad y compras</h3>
+        <p>La aplicación es gratuita, contiene publicidad de Google AdMob y actualmente no ofrece compras integradas.</p>
+      </article>
+    </main>
+
+    <main data-lang="uk" hidden>
+      <header class="hero">
+        <div class="eyebrow">Підтримка</div>
+        <h1>Як ми можемо допомогти?</h1>
+        <p>Зв’яжіться з нами, якщо вам потрібна допомога з Bip Learn Words або ви хочете повідомити про проблему.</p>
+      </header>
+
+      <article class="card">
+        <h2>Зв’язатися</h2>
+        <p>Електронна пошта: <a href="mailto:margaritka251289@gmail.com">margaritka251289@gmail.com</a></p>
+        <p>Зазвичай ми відповідаємо протягом кількох робочих днів.</p>
+        <a class="cta" href="mailto:margaritka251289@gmail.com">Надіслати листа</a>
+      </article>
+
+      <article class="card">
+        <h2>Поширені запитання</h2>
+        <h3>Прогрес зник після повторного встановлення</h3>
+        <p>Прогрес зберігається лише на пристрої. Після видалення застосунку локальна база видаляється. Хмарна синхронізація наразі недоступна.</p>
+        <h3>Я не отримую нагадування</h3>
+        <p>Увімкніть нагадування в налаштуваннях Bip Learn Words і дозвольте сповіщення в системних налаштуваннях iOS або Android.</p>
+        <h3>Немає звуку або вимови</h3>
+        <p>Перевірте налаштування музики й звуків у застосунку, гучність пристрою та беззвучний режим. Для вимови використовуються записи або системний синтез мовлення.</p>
+        <h3>Мови</h3>
+        <p>Інтерфейс доступний англійською, іспанською, російською та українською мовами. Доступні комбінації навчальних мов залежать від вибраної рідної мови.</p>
+        <h3>Реклама та покупки</h3>
+        <p>Застосунок безкоштовний, містить рекламу Google AdMob і наразі не пропонує вбудованих покупок.</p>
+      </article>
+    </main>
+
+    <p class="footer">Bip Learn Words · com.snowingsnake.languageLearn</p>
   </div>
 </body>
 </html>
